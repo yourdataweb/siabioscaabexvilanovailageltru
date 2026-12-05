@@ -1,10 +1,10 @@
 # Sia Biosca - Abex Vilanova i la Geltrú
 
-> Botiga a Ronda d'Europa, 69, Vilanova i la Geltrú. Sia Biosca - Abex Vilanova i la Geltrú, amb atenció directa i telèfon de contacte.
+> Botiga a Ronda d'Europa, 69, , Vilanova i la Geltrú. Sia Biosca - Abex Vilanova i la Geltrú, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-Sia Biosca - Abex Vilanova i la Geltrú és botiga a Ronda d'Europa, 69, a Vilanova i la Geltrú.
+Sia Biosca - Abex Vilanova i la Geltrú és botiga a Ronda d'Europa, 69, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -46,11 +46,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://siabioscaabexvilanovailageltru.vilanovailageltru.info/) — default
-- [Español](https://siabioscaabexvilanovailageltru.vilanovailageltru.info/es/)
-- [English](https://siabioscaabexvilanovailageltru.vilanovailageltru.info/en/)
+- [Català](https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info/) — default
+- [Español](https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info/es/)
+- [English](https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://siabioscaabexvilanovailageltru.vilanovailageltru.info
-- Sitemap: https://siabioscaabexvilanovailageltru.vilanovailageltru.info/sitemap.xml
+- Home: https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info
+- Sitemap: https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info/sitemap.xml

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://siabioscaabexvilanovailageltru.vilanovailageltru.info/sitemap.xml
+Sitemap: https://sia-biosca-abex-vilanova-i-la-geltru.vilanovailageltru.info/sitemap.xml
